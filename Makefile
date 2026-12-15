@@ -8,7 +8,7 @@ include $(DEVKITPRO)/libnx/switch_rules
 TARGET      := RaymanOrigins
 BUILD       := build
 SOURCES     := source
-INCLUDES    := include
+INCLUDES    := include $(DEVKITPRO)/libnx/include
 
 APP_TITLE   := Rayman Origins NX
 APP_AUTHOR  := Ray_Voidman
