@@ -1,5 +1,6 @@
 export DEVKITPRO := /opt/devkitpro
 export PATH      := /opt/devkitpro/devkitA64/bin:/opt/devkitpro/tools/bin:$(PATH)
+export LD        := aarch64-none-elf-g++
 
 TOPDIR ?= $(CURDIR)
 include $(DEVKITPRO)/libnx/switch_rules
